@@ -1,0 +1,4 @@
+json 미니 서버
+
+옛날 json:  npm i json-server@0.17.4
+서버 열기: npx json-server --watch db.json --port 5000
